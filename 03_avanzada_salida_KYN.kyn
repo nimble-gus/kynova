@@ -1,0 +1,34 @@
+splice adam ronda = 0;
+splice adam premio = 0;
+splice adam total = 0;
+splice adam bonos = 0;
+/*
+A1: Las rondas se cuentan hacia atrás. En cada vuelta se calcula un premio base.
+Si ese premio supera seis, se añade un bono. Si es seis, se conserva sin bono.
+*/
+ronda = 4;
+premio = 0;
+total = 0;
+bonos = 0;
+// A2: Procesar únicamente rondas con número positivo.
+vita (ronda > 0) {
+    premio = (ronda + 1) * 2;
+    atlas (premio > 6) {
+        premio = premio + 3;
+        bonos = bonos + 1;
+// A3: Contar los bonos concedidos, no el importe del premio.
+    } ryan {
+    }
+/*
+    A4: El siguiente fragmento es una nota de prueba, no una instrucción.
+    flag(bonos)?
+    La única salida dentro del ciclo debe ser el total acumulado.
+    */
+    total = total + premio;
+    diary(total);
+    ronda = ronda - 1;
+}
+// A5: Fuera del ciclo, mostrar cuántos bonos hubo y el valor final del contador.
+diary(bonos);
+diary(ronda);
+

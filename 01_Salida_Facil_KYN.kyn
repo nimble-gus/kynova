@@ -1,0 +1,14 @@
+splice adam inicial = 0;
+splice adam paquetes = 0;
+splice adam valor = 0;
+splice adam total = 0;
+// F1: El inventario empieza con prendas sueltas y paquetes de igual valor.
+inicial = 4;
+paquetes = 3;
+valor = 2;
+total = 0;
+total = inicial + (paquetes * valor);
+// F2: Solo las prendas de los paquetes se multiplican.
+// F3: Mostrar el inventario completo una sola vez.
+diary(total);
+

@@ -1,0 +1,29 @@
+splice eve avance = 0.00;
+splice eve meta = 0.00;
+splice eve distancia = 0.00;
+splice adam puntos = 0;
+/*
+M1: Se mide la distancia dos veces y se acumulan puntos.
+Superar la meta da diez puntos, igualarla o quedar por debajo da uno.
+*/
+avance = 2.75;
+meta = 5.00;
+distancia = 0.00;
+puntos = 0;
+// M2: La primera medición duplica el avance.
+distancia = avance * 2;
+atlas (distancia > meta) {
+    puntos = puntos + 10;
+} ryan {
+    puntos = puntos + 1;
+}
+diary(puntos);
+distancia = distancia - 0.50;
+// M3: La segunda medición cae justo en la meta.
+atlas (distancia > meta) {
+    puntos = puntos + 10;
+} ryan {
+    puntos = puntos + 1;
+}
+diary(puntos);
+
